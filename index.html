@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PL Construction & Engineering Services — Precision Cutting. Safe Execution.</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+  <meta name="description" content="PL Construction & Engineering Services - Precision Cutting, Safe Execution. RCC Cutting, Core Cutting, Anchoring, Waterproofing and more. Contact: plservices4you@gmail.com">
+
+  <style>
+    :root{
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --muted: #6b7280;
+      --accent: #0f5eff;
+      --accent-2: #f59e0b;
+      --dark: #0b1220;
+      --glass: rgba(15,94,255,0.06);
+      --radius: 12px;
+      --shadow: 0 6px 20px rgba(11,18,32,0.08);
+      --fluid-padding: clamp(16px, 4vw, 36px);
+      font-synthesis: none;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #ffffff);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    /* Container */
+    .container{
+      max-width:1200px;
+      margin:0 auto;
+      padding: calc(var(--fluid-padding) + 12px);
+    }
+
+    /* Header / Nav */
+    header{
+      position:sticky;
+      top:0;
+      z-index:40;
+      backdrop-filter: blur(6px);
+      background: rgba(255,255,255,0.7);
+      border-bottom: 1px solid rgba(11,18,32,0.04);
+    }
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      height:72px;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:var(--dark);
+    }
+    .logo{
+      width:52px;
+      height:52px;
+      border-radius:10px;
+      background: linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:grid;
+      place-items:center;
+      color:white;
+      font-weight:800;
+      font-family: Poppins, Inter, sans-serif;
+      box-shadow: var(--shadow);
+      flex-shrink:0;
+    }
+    .brand h1{margin:0;font-size:16px}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;align-items:center}
+    nav a{color:var(--dark);text-decoration:none;font-weight:600;font-size:14px;opacity:0.9}
+    nav a:hover{color:var(--accent);transform:translateY(-2px)}
+
+    .cta{
+      padding:10px 14px;
+      background:var(--accent);
+      color:white;
+      border-radius:10px;
+      font-weight:700;
+      font-family:Poppins, Inter;
+      box-shadow: 0 8px 20px rgba(15,94,255,0.12);
+      text-decoration:none;
+    }
+    .cta:active{transform:translateY(1px)}
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:28px;
+      align-items:center;
+      padding-top:28px;
+      padding-bottom:32px;
+    }
+    @media(min-width:900px){
+      .hero{grid-template-columns: 1fr 420px}
+    }
+    .hero-left h2{
+      font-family:Poppins, Inter;
+      font-size:28px;
+      margin:0 0 10px;
+      line-height:1.05;
+    }
+    .hero-left p.lead{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size:15px;
+    }
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{
+      padding:12px 16px;border-radius:10px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:10px;
+    }
+    .btn-primary{background:var(--accent);color:white;box-shadow:0 10px 30px rgba(15,94,255,0.12)}
+    .btn-outline{background:transparent;border:1px solid rgba(11,18,32,0.06);color:var(--dark)}
+
+    .hero-card{
+      background:var(--card);
+      border-radius:14px;
+      padding:18px;
+      box-shadow:var(--shadow);
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      min-height:220px;
+    }
+    .stat{display:flex;justify-content:space-between;align-items:center}
+    .stat .num{font-size:22px;font-weight:700}
+    .stat .lbl{color:var(--muted);font-size:13px}
+
+    /* About + Services */
+    section{margin-top:30px;margin-bottom:18px}
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:18px;
+    }
+    .grid{
+      display:grid;
+      gap:16px;
+    }
+    .services-grid{
+      grid-template-columns: repeat(1,1fr);
+    }
+    @media(min-width:700px){
+      .services-grid{grid-template-columns: repeat(3,1fr)}
+    }
+    .service{
+      padding:16px;border-radius:12px;border:1px solid rgba(11,18,32,0.04);
+      transition:transform .28s ease, box-shadow .28s ease;
+      background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(245,247,250,0.6));
+    }
+    .service:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(11,18,32,0.06)}
+    .service h4{margin:0 0 6px;font-size:15px}
+    .service p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Projects */
+    .projects-grid{
+      grid-template-columns: repeat(1,1fr);
+    }
+    @media(min-width:800px){
+      .projects-grid{grid-template-columns: repeat(2,1fr)}
+    }
+    .project-card{
+      display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:12px;border:1px solid rgba(11,18,32,0.04);
+      background:linear-gradient(180deg,#fff,#fbfdff);
+      transition:transform .2s ease;
+    }
+    .project-card:hover{transform:translateY(-6px)}
+    .project-thumb{
+      width:82px;height:82px;border-radius:8px;background:linear-gradient(135deg,var(--accent-2),var(--accent));
+      display:grid;place-items:center;color:white;font-weight:700;
+      flex-shrink:0;
+    }
+    .project-body h5{margin:0 0 6px;font-size:15px}
+    .project-body p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Clients */
+    .clients-grid{
+      display:grid;
+      grid-template-columns: repeat(2,1fr);
+      gap:12px;
+    }
+    @media(min-width:520px){
+      .clients-grid{grid-template-columns: repeat(4,1fr)}
+    }
+    @media(min-width:900px){
+      .clients-grid{grid-template-columns: repeat(6,1fr)}
+    }
+    .client{
+      display:flex;align-items:center;gap:10px;padding:8px;border-radius:10px;background:rgba(11,18,32,0.02);
+      justify-content:center;
+      min-height:64px;
+      border:1px dashed rgba(11,18,32,0.03);
+    }
+    .client .logo-placeholder{
+      width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:grid;place-items:center;color:white;font-weight:700;font-family:Poppins;
+    }
+    .client span{font-size:12px;color:var(--muted);display:block;text-align:center}
+
+    /* Contact */
+    .contact-grid{
+      grid-template-columns: 1fr;
+      gap:16px;
+    }
+    @media(min-width:900px){
+      .contact-grid{grid-template-columns: 1fr 420px}
+    }
+    .contact-form input, .contact-form textarea{
+      width:100%;padding:12px;border-radius:10px;border:1px solid rgba(11,18,32,0.06);font-size:14px;margin-bottom:12px;
+    }
+    .contact-form button{padding:12px 16px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:700}
+
+    /* Footer */
+    footer{margin-top:28px;padding:22px 0;color:var(--muted);font-size:13px;border-top:1px solid rgba(11,18,32,0.04)}
+    .foot-grid{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+
+    /* Utilities */
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);font-weight:700;color:var(--accent)}
+
+    /* micro interactions */
+    a:focus, button:focus, input:focus, textarea:focus{outline:3px solid rgba(15,94,255,0.12);outline-offset:2px}
+
+    /* Responsive nav collapse */
+    .hamburger{display:inline-flex;align-items:center;gap:8px;padding:8px;border-radius:8px;border:1px solid rgba(11,18,32,0.04);background:white}
+    @media(min-width:900px){.hamburger{display:none}}
+
+    .mobile-nav{display:none}
+    .mobile-nav.open{display:block;padding:12px;background:transparent}
+
+    /* subtle entrance */
+    .fade-in{opacity:0;transform:translateY(6px);animation:enter .6s forwards}
+    @keyframes enter{to{opacity:1;transform:none}}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="PL Construction & Engineering Services Home">
+        <div class="logo">PL</div>
+        <div>
+          <h1>PL Construction & Engineering</h1>
+          <p>Precision Cutting. Safe Execution.</p>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="desktop-nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="cta" href="mailto:plservices4you@gmail.com">Get a Quote</a>
+
+        <!-- mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M4 6h16M4 12h16M4 18h16" stroke="#0b1220" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNav" class="mobile-nav container" style="display:none"></div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-left fade-in">
+        <h2 id="hero-heading">PL Construction & Engineering Services</h2>
+        <p class="lead">Precision Cutting. Safe Execution. We deliver expert concrete and structural cutting, anchoring, waterproofing, and interior finish works with an emphasis on safety and precision.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Request Quote</a>
+          <a class="btn btn-outline" href="#projects">Our Projects</a>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <div class="card" style="display:flex;gap:12px;align-items:center;min-width:190px">
+            <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;color:white;font-weight:800">✓</div>
+            <div>
+              <div style="font-weight:700">Safety-first operations</div>
+              <div class="muted small">Comprehensive safety protocols at every stage</div>
+            </div>
+          </div>
+          <div class="card" style="display:flex;gap:12px;align-items:center;min-width:190px">
+            <div style="width:56px;height:56px;border-radius:10px;background:#eef2ff;display:grid;place-items:center;color:var(--accent);font-weight:800">⚙</div>
+            <div>
+              <div style="font-weight:700">Specialized equipment</div>
+              <div class="muted small">Diamond wire & wall saw solutions</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card fade-in" aria-label="At-a-glance">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div style="font-size:13px;color:var(--muted)">Locations</div>
+            <div class="num">Mehdipatnam, Hyderabad</div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-size:13px;color:var(--muted)">Contact</div>
+            <div class="num">+91 96183 83481</div>
+          </div>
+        </div>
+
+        <div style="height:1px;background:linear-gradient(90deg, rgba(11,18,32,0.03), rgba(11,18,32,0.01));margin:12px 0;border-radius:2px"></div>
+
+        <div class="stat">
+          <div>
+            <div class="num">Core Competency</div>
+            <div class="lbl">Precision cutting & safe execution</div>
+          </div>
+          <div style="text-align:right">
+            <div class="num">GST: 36BXCPP4415Q1ZZ</div>
+            <div class="lbl">Registered</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT + SERVICES -->
+    <section id="about" class="fade-in">
+      <div style="display:flex;gap:18px;flex-direction:column">
+        <div class="card">
+          <h3 style="margin:0 0 8px">About Us</h3>
+          <p class="muted" style="margin:0">
+            We specialize in precision cutting. We prioritize safety in every aspect of operations. Our workforce is experienced and dedicated to excellence.
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 12px">Our Services</h3>
+          <div class="grid services-grid">
+            <!-- Use exact wording as provided -->
+            <div class="service">
+              <h4>1. RCC Concrete Cutting</h4>
+              <p>Controlled cutting of reinforced concrete structures with precision and minimal disturbance.</p>
+            </div>
+
+            <div class="service">
+              <h4>2. Core Cutting</h4>
+              <p>Accurate core extraction for utilities, ducts, or structural testing using diamond tooling.</p>
+            </div>
+
+            <div class="service">
+              <h4>3. Anchoring</h4>
+              <p>Installation of mechanical and chemical anchors to ensure structural integrity and safety.</p>
+            </div>
+
+            <div class="service">
+              <h4>4. Waterproofing</h4>
+              <p>Comprehensive waterproofing solutions for basements, roofs and critical structural elements.</p>
+            </div>
+
+            <div class="service">
+              <h4>5. False Ceiling Works</h4>
+              <p>Precision installation and finishes for commercial and residential false ceilings.</p>
+            </div>
+
+            <div class="service">
+              <h4>6. Wall Saw – Ideal for vertical cuts in concrete structures.</h4>
+              <p>Wall saws provide vertical cutting accuracy with minimal vibration.</p>
+            </div>
+
+            <div class="service">
+              <h4>7. Diamond Wire Saw – Precision cutting for various materials with efficiency.</h4>
+              <p>Diamond wire saws deliver clean, efficient cuts for large concrete sections and structures.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT EXPERIENCE -->
+    <section id="projects" class="fade-in" aria-labelledby="projects-heading">
+      <h3 id="projects-heading" style="margin:0 0 12px">Project Experience</h3>
+      <div class="grid projects-grid">
+        <div class="project-card card">
+          <div class="project-thumb">HA</div>
+          <div class="project-body">
+            <h5>HIAIL Airport Project</h5>
+            <p class="muted">Successful diamond cutting for L&amp;T Constructions.</p>
+          </div>
+        </div>
+
+        <div class="project-card card">
+          <div class="project-thumb">PH</div>
+          <div class="project-body">
+            <h5>Phoenix Projects Collaboration</h5>
+            <p class="muted">Executed core cutting and waterproofing solutions.</p>
+          </div>
+        </div>
+
+        <div class="project-card card">
+          <div class="project-thumb">YH</div>
+          <div class="project-body">
+            <h5>Yashoda Hospitals Project</h5>
+            <p class="muted">Implemented anchoring systems for structural integrity.</p>
+          </div>
+        </div>
+
+        <div class="project-card card">
+          <div class="project-thumb">MT</div>
+          <div class="project-body">
+            <h5>Movie Towers Development</h5>
+            <p class="muted">Provided false ceiling works with precision.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section id="clients" class="fade-in">
+      <h3 style="margin:0 0 12px">Our Top Clients</h3>
+      <p class="muted small">Logos shown as placeholders — replace with real client logos when available.</p>
+
+      <div class="card" style="margin-top:12px">
+        <div class="clients-grid">
+          <!-- list given clients -->
+          <div class="client"><div class="logo-placeholder">L&amp;T</div><span>L&amp;T</span></div>
+          <div class="client"><div class="logo-placeholder">MEIL</div><span>MEIL</span></div>
+          <div class="client"><div class="logo-placeholder">YH</div><span>Yashoda Hospitals</span></div>
+          <div class="client"><div class="logo-placeholder">PC</div><span>Pooja Crafted Homes</span></div>
+          <div class="client"><div class="logo-placeholder">CCC</div><span>Consolidated Construction Consortium</span></div>
+          <div class="client"><div class="logo-placeholder">NCC</div><span>NCC Urban</span></div>
+          <div class="client"><div class="logo-placeholder">PHX</div><span>Phoenix</span></div>
+          <div class="client"><div class="logo-placeholder">MT</div><span>Movie Towers</span></div>
+          <div class="client"><div class="logo-placeholder">VB</div><span>Vamsiram Builders</span></div>
+          <div class="client"><div class="logo-placeholder">MH</div><span>My Home Group</span></div>
+          <div class="client"><div class="logo-placeholder">JP</div><span>Janapriya</span></div>
+          <div class="client"><div class="logo-placeholder">CH</div><span>Continental Hospitals</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="fade-in" aria-labelledby="contact-heading" style="margin-top:20px">
+      <h3 id="contact-heading" style="margin:0 0 12px">Contact</h3>
+      <div class="grid contact-grid">
+        <div class="card contact-form">
+          <form id="contactForm">
+            <label for="name" class="small">Your name</label>
+            <input id="name" name="name" type="text" placeholder="Name" required>
+
+            <label for="email" class="small">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+            <label for="phone" class="small">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+91 9XXXXXXXXX" required>
+
+            <label for="message" class="small">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+
+            <button type="submit">Send Message</button>
+
+            <div id="formMsg" role="status" style="margin-top:10px;display:none"></div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h4 style="margin:0 0 8px">Get in touch</h4>
+          <p class="muted small" style="margin:0 0 12px">We respond quickly to project inquiries — email or call us.</p>
+
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div><strong>Email:</strong> <a href="mailto:plservices4you@gmail.com">plservices4you@gmail.com</a></div>
+            <div><strong>Phone:</strong> <a href="tel:+919618383481">+91 96183 83481</a></div>
+            <div><strong>Location:</strong> Mehdipatnam, Hyderabad</div>
+            <div><strong>GST:</strong> 36BXCPP4415Q1ZZ</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <h5 style="margin:0 0 8px">Quick services</h5>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <span class="badge">Core Cutting</span>
+              <span class="badge">Waterproofing</span>
+              <span class="badge">Anchoring</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container foot-grid">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="logo" style="width:44px;height:44px;border-radius:8px">PL</div>
+          <div>
+            <div style="font-weight:700">PL Construction & Engineering Services</div>
+            <div class="muted small">Precision Cutting. Safe Execution.</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+          <div class="small muted">Email: <a href="mailto:plservices4you@gmail.com">plservices4you@gmail.com</a></div>
+          <div class="small muted">Phone: <a href="tel:+919618383481">+91 96183 83481</a></div>
+          <div class="small muted">Mehdipatnam, Hyderabad</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Mobile nav toggling
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    const links = [
+      {href:'#about', label:'About'},
+      {href:'#services', label:'Services'},
+      {href:'#projects', label:'Projects'},
+      {href:'#clients', label:'Clients'},
+      {href:'#contact', label:'Contact'},
+    ];
+    hamburger.addEventListener('click', () => {
+      if(!mobileNav.classList.contains('open')){
+        mobileNav.classList.add('open');
+        mobileNav.innerHTML = '<nav><ul style="list-style:none;padding:8px 0;margin:0;display:flex;flex-direction:column;gap:8px">' +
+          links.map(l => `<li><a href="${l.href}" style="text-decoration:none;padding:10px 8px;border-radius:8px;display:block;color:var(--dark)">${l.label}</a></li>`).join('') +
+          '</ul></nav>';
+      } else {
+        mobileNav.classList.remove('open');
+        mobileNav.innerHTML = '';
+      }
+    });
+
+    // Simple contact form handling (no backend). Provide mailto fallback.
+    const form = document.getElementById('contactForm');
+    const formMsg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const phone = form.phone.value.trim();
+      const message = form.message.value.trim();
+
+      if(!name || !email || !message || !phone){
+        showMessage('Please fill all fields.', false);
+        return;
+      }
+
+      // Compose an email link (mailto) for quick outreach
+      const subject = encodeURIComponent('Project Inquiry from ' + name);
+      const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}`
+      );
+
+      // show success UI and provide mailto button / fallback
+      showMessage('Ready to send — click the link below to open your email client.', true);
+      formMsg.innerHTML = `
+        <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="mailto:plservices4you@gmail.com?subject=${subject}&body=${body}">Open Email Client</a>
+          <button id="copyBtn" class="btn btn-outline" type="button">Copy Message</button>
+        </div>`;
+
+      // copy to clipboard
+      setTimeout(()=> {
+        const copyBtn = document.getElementById('copyBtn');
+        if(copyBtn){
+          copyBtn.addEventListener('click', () => {
+            const text = `To: plservices4you@gmail.com\nSubject: ${decodeURIComponent(subject)}\n\n${decodeURIComponent(body)}`;
+            navigator.clipboard?.writeText(text).then(() => {
+              showMessage('Message copied to clipboard. You can paste it in your email client.', true);
+            }, ()=>{
+              showMessage('Could not copy automatically. Please copy manually.', false);
+            });
+          });
+        }
+      }, 80);
+    });
+
+    function showMessage(text, ok=true){
+      formMsg.style.display = 'block';
+      formMsg.textContent = text;
+      formMsg.style.color = ok ? 'green' : 'crimson';
+    }
+
+    // Entrance animations on load
+    document.addEventListener('DOMContentLoaded', () => {
+      const nodes = document.querySelectorAll('.fade-in');
+      nodes.forEach((n,i) => {
+        n.style.animationDelay = (i*80) + 'ms';
+      });
+    });
+
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const hash = this.getAttribute('href');
+        if(hash.length > 1){
+          e.preventDefault();
+          const el = document.querySelector(hash);
+          if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+          // close mobile nav if open
+          if(mobileNav.classList.contains('open')){
+            mobileNav.classList.remove('open');
+            mobileNav.innerHTML = '';
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
